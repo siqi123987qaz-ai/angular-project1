@@ -1,15 +1,15 @@
-# 📊 Real-Time System Metrics Portal
+# Real-Time System Metrics Portal
 
 A high-performance, mobile-responsive Angular web portal built with TypeScript that displays real-time system metrics (CPU, Memory, and Network) fetched from a local configuration and managed via asynchronous streams.
 
-## 🚀 Core Features & Assignment Requirements
+## Core Features & Assignment Requirements
 
 - **Initial REST Fetch:** Executes a baseline data load from the project's internal data source (`public/metrics.json`) upon component initialization.
 - **Simulated Real-Time Streams:** Leverages an RxJS-driven background routine to dynamically update metric values, calculate severity states, and refresh timestamps every 3 seconds to simulate a live server connection.
 - **Reactive Severity Filtering:** Features quick-toggle UI controls to filter active system logs by severity state (`Info`, `Warning`, `Critical`, or `All`) on the fly.
 - **Mobile-First Responsive Layout:** Implements a fluid CSS Grid architecture that rearranges components automatically for smartphone, tablet, and desktop viewports.
 
-## 🛠️ Performance & Architecture Highlights
+## Performance & Architecture Highlights
 
 This solution was explicitly designed around optimal frontend performance and strict resource management:
 
@@ -19,7 +19,7 @@ This solution was explicitly designed around optimal frontend performance and st
 
 ---
 
-## 💻 Development Commands
+## Development Commands
 
 ### Start the Local Server
 To start the local development server and run the portal, use:
