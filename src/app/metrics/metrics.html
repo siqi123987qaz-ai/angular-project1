@@ -1,0 +1,26 @@
+<div class="dashboard-container">
+    <header class="header">
+        <h1>Real-Time Metrics Dashboard</h1>
+        <div class="filter-group">
+            <button (click)="setFilter('all')">All</button>
+            <button class="btn-info" (click)="setFilter('info')">Info</button>
+            <button class="btn-warning" (click)="setFilter('warning')">Warning</button>
+            <button class="btn-critical" (click)="setFilter('critical')">Critical</button>
+        </div>
+    </header>
+
+    <div class="grid" *ngIf="filteredMetrics$ | async as metrics">
+        <div *ngFor="let metric of metrics; trackBy: trackById"
+                class="card"
+                [class.info]="metric.severity === 'info'"
+                [class.warning]="metric.severity === 'warning'"
+                [class.critical]="metric.severity === 'critical'">
+            <div class="card-header">
+                <h2>{{ metric.type }}</h2>
+                <span class="badge">{{ metric.severity }}</span>
+            </div>
+            <div class="value">{{ metric.value }}%</div>
+            <div class="time">Updated: {{ metric.timestamp | date:'mediumTime' }}</div>
+        </div>
+    </div>
+</div>

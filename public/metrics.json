@@ -1,0 +1,5 @@
+[
+  { "id": "1", "type": "CPU", "value": 45, "severity": "info", "timestamp": 1678886400000 },
+  { "id": "2", "type": "Memory", "value": 85, "severity": "warning", "timestamp": 1678886405000 },
+  { "id": "3", "type": "Network", "value": 98, "severity": "critical", "timestamp": 1678886410000 }
+]
